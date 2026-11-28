@@ -119,7 +119,7 @@ import re
 # res = re.findall('Me*ow', 'dfndjifMeowmeow', flags=re.IGNORECASE)
 # print(res)
 
-res = re.findall('^Me*ow', """dfndjifMeowmeow
-Meeowsdkf
-Meowsjdfnj""", flags=re.MULTILINE)
-print(res)
+# res = re.findall('^Me*ow', """dfndjifMeowmeow
+# Meeowsdkf
+# Meowsjdfnj""", flags=re.MULTILINE)
+# print(res)
